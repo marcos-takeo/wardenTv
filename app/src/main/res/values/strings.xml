@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Warden TV</string>
+    <string name="service_label">Warden TV Guard</string>
+    <string name="service_desc">Detects which app is open so Warden TV can lock it behind your PIN.</string>
+</resources>
